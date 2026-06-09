@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id='n1'> + <input id='n2'><br>
+<button onclick='somar()'>Somar</button><br>
+<button onclick='subtrair()'>Subtrair</button><br>
+<button onclick='multiplicar()'>Multiplicar</button><br>
+<button onclick='dividir()'>Dividir</button><br>
+<p id='resultado'></p>
+
+
+<script>
+function somar() {
+let a = parseFloat(document.getElementById('n1').value);
+let b = parseFloat(document.getElementById('n2').value);
+    document.getElementById('resultado').textContent = isNaN(a) || isNaN(b) ? "Preencha os campos!": a+b;}
+
+function subtrair(){
+    let a = parseFloat(document.getElementById('n1').value);
+    let b = parseFloat(document.getElementById('n2').value);
+    document.getElementById('resultado').textContent = isNaN(a) || isNaN(b) ? "Preencha os campos!": a-b;}
+
+
+function multiplicar(){
+    let a = parseFloat(document.getElementById('n1').value);
+    let b = parseFloat(document.getElementById('n2').value);
+        document.getElementById('resultado').textContent = isNaN(a) || isNaN(b) ? "Preencha os campos!": a*b;}
+
+function dividir(){
+    let a = parseFloat(document.getElementById('n1').value);
+    let b = parseFloat(document.getElementById('n2').value);
+    document.getElementById('resultado').textContent = isNaN(a) || isNaN(b) ? "Preencha os campos!": a/b;}
+
+</script>
+</body>
+</html>

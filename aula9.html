@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1 id="texto">Oieeee :3</h1>
+
+<button>
+    clicai-me
+</button>
+
+<br>
+
+<input id="digitado" placeholder="Digite agui xD">
+<br>
+<img src="https://i1.sndcdn.com/avatars-0jZXfQ8leR1Xryw6-5COI2w-t1080x1080.jpg" id="carro" style="height:90px; width: 90px;">
+
+<script>
+
+let botao = document.querySelector("button").addEventListener("click", function(){
+    document.getElementById("texto").textContent="Tchau..."
+})
+
+let texto = document.querySelector("input").addEventListener("input", function()
+{
+    document.getElementById("secreto").textContent=document.querySelector("input").value
+});
+
+document.querySelector("img").addEventListener("mouseover", function()
+{
+    document.getElementById("carro").style.borderRadius="10px";
+});
+document.querySelector("img").addEventListener("mouseout", function()
+{
+    document.getElementById("carro").style.borderRadius="0px"
+})
+
+</script>
+
+<p id="secreto"></p>
+
+
+</body>
+</html>

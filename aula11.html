@@ -1,0 +1,31 @@
+<!--
+
+1- O escopo de função define que uma variável só será declarada dentro do corpo de uma função
+O escopo de bloco é similar, definindo a declaração da variável dentro de um bloco como if ou while
+
+
+2-
+
+var x = 1;
+function teste() {
+console.log(x); //Retorna 1
+var x = 2;
+console.log(x); //Retorna 2
+}
+teste(); Retorna 1 e 2
+
+
+3-
+function exemplo() {
+if (true) {
+let nome = "Ana";
+}
+console.log(nome);
+}
+
+4 - Por causa da utilização de var para definir o i ele nunca sai do valor de 0, o que é corrigível
+quando se usa let pois este respeita o escopo de função.
+
+-->
+
+
